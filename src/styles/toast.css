@@ -1,0 +1,42 @@
+.Toastify__toast {
+  font-family: inherit;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.Toastify__toast--success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.Toastify__toast--error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.Toastify__toast--warning {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.Toastify__toast--info {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+.Toastify__progress-bar--success {
+  background: #28a745;
+}
+
+.Toastify__progress-bar--error {
+  background: #dc3545;
+}
+
+.Toastify__progress-bar--warning {
+  background: #ffc107;
+}
+
+.Toastify__progress-bar--info {
+  background: #17a2b8;
+}
+

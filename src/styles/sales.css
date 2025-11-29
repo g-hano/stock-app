@@ -1,0 +1,24 @@
+.sale-summary {
+  background: #e7f3ff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #0066cc;
+}
+
+.sale-summary h3 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.sale-summary p {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #666;
+}
+
+.sale-summary strong {
+  color: #0066cc;
+  font-size: 1.5rem;
+}
+
